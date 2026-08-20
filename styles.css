@@ -1,8 +1,8 @@
-body {
-    background-color: #F8F4F9;
-    font-family: "Jersey 15", sans-serif;
+.body-class {
+    background-color: lightgray;
+    font-family: Arial, Helvetica,"Jersey 15", sans-serif;
     font-weight: 50;
-    font-size: large;
+    font-size: medium;
     font-style: normal;
 }
 
@@ -10,10 +10,11 @@ h1, h2, h3, th, input {
     font-weight: bold;
 }
 
-table {
+.cool-table {
     border-style: solid;
     border-width: 2px;
     border-radius: 4px;
+    border-color: green;
 }
 
 th {
@@ -34,6 +35,32 @@ input {
     border-radius: 7px;
 }
 
-img {
-    border-radius: 5px;
+.cool-img {
+    border-radius: 10px;
+    border-style: dashed;
+    border-color: #6d6d6d;
+}
+
+#agreement {
+    padding: 2px;
+}
+
+.cool-stuff {
+    font-style: normal;
+    background-color: lightblue;
+}
+
+#header-title {
+    color: blue;
+}
+#player {
+    color: purple;
+}
+
+.idk {
+    font-weight: bolder;
+}
+
+#apply {
+    background-color: orange;
 }
