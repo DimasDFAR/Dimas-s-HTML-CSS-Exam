@@ -1,0 +1,39 @@
+body {
+    background-color: #F8F4F9;
+    font-family: "Jersey 15", sans-serif;
+    font-weight: 50;
+    font-size: large;
+    font-style: normal;
+}
+
+h1, h2, h3, th, input {
+    font-weight: bold;
+}
+
+table {
+    border-style: solid;
+    border-width: 2px;
+    border-radius: 4px;
+}
+
+th {
+    border-style: solid;
+    border-width: 2px;
+    border-radius: 4px;
+}
+
+td {
+    border-style: solid;
+    border-width: 1px;
+    border-radius: 4px;
+}
+
+input {
+    padding: 5px;
+    border-style: solid;
+    border-radius: 7px;
+}
+
+img {
+    border-radius: 5px;
+}
